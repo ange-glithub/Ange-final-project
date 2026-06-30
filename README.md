@@ -1,3 +1,6 @@
+user information for login 
+Admin Email: admin@cypadi.com
+Password: password123
 <<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
